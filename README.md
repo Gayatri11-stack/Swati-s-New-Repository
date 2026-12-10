@@ -1,4 +1,4 @@
 # Swati-s-New-Repository
 This is my first Git Repository
 <br>
-Author - Gayatri Dora
+Author - Gayatri (Hello World)
